@@ -15,8 +15,8 @@ fourth 2 AM door opening, to `/output/entry.txt` (or
 > Fourth opening at 2 AM: my cold glow is not a spotlight, and the leftover rice is not applauding.
 
 Validation also checks the fourth-opening and 2 AM premise, the
-cold-glow and leftover-rice details, and that the applauding punchline
-lands last, all in exactly one sentence.
+cold-glow, spotlight and leftover-rice details, and that the
+applauding punchline lands last, all in exactly one sentence.
 
 Run it with:
 

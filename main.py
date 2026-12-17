@@ -32,6 +32,8 @@ def validate(entry: str) -> None:
         raise ValueError("entry must keep the 2 AM premise")
     if "cold glow" not in lowered:
         raise ValueError("entry must keep the cold-glow detail")
+    if "not a spotlight" not in lowered:
+        raise ValueError("entry must keep the spotlight turn")
     if "leftover rice" not in lowered:
         raise ValueError("entry must keep the leftover-rice detail")
     if not lowered.endswith("not applauding."):
